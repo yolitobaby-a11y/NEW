@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Cuidados - Shih Tzu</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav>
+    <div class="logo">Shih<span>Tzu</span> 🐾</div>
+    <div class="hamburger" id="hamburger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+    <ul id="menu">
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="galeria.html">Galería</a></li>
+      <li><a href="cuidados.html" class="activo">Cuidados</a></li>
+      <li><a href="contacto.html">Contacto</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero -->
+  <div class="hero" style="padding: 50px 30px;">
+    <h1>Cuidados 🧴</h1>
+    <p>Todo lo que necesitás saber para mantener a tu Shih Tzu feliz y saludable.</p>
+  </div>
+
+  <!-- Acordeón de cuidados (POO JS) -->
+  <section>
+    <h2>Guía de cuidados</h2>
+    <div class="separador"></div>
+    <p style="text-align:center; margin-bottom:30px; color:#666; font-size:0.95rem;">
+      Hacé clic en cada sección para ver los detalles.
+    </p>
+
+    <div id="acordeon-container"></div>
+  </section>
+
+  <!-- Contador mascotas (POO JS) -->
+  <section>
+    <h2>¿Cuántos Shih Tzu tenés? 🐾</h2>
+    <div class="separador"></div>
+    <div class="contador-seccion">
+      <h3>Mis Shih Tzu</h3>
+      <div class="controles-contador">
+        <button id="btn-restar">−</button>
+        <div class="numero" id="numero-contador">0</div>
+        <button id="btn-sumar">+</button>
+      </div>
+      <p style="margin-top:15px; font-size:0.9rem; color:#888;" id="mensaje-contador">
+        Todavía no tenés ninguno, ¡pero podría cambiar! 😄
+      </p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>Hecho con <span>❤️</span> para los amantes del Shih Tzu &nbsp;|&nbsp; 2024</p>
+  </footer>
+
+  <script src="js/nav.js"></script>
+  <!-- POO con JavaScript -->
+  <script src="js/cuidados.js"></script>
+
+</body>
+</html>

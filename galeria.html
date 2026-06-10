@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Galería - Shih Tzu</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav>
+    <div class="logo">Shih<span>Tzu</span> 🐾</div>
+    <div class="hamburger" id="hamburger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+    <ul id="menu">
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="galeria.html" class="activo">Galería</a></li>
+      <li><a href="cuidados.html">Cuidados</a></li>
+      <li><a href="contacto.html">Contacto</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero pequeño -->
+  <div class="hero" style="padding: 50px 30px;">
+    <h1>Galería 📸</h1>
+    <p>Mirá estas fotos tan adorables. Hacé clic en cualquiera para ver más info.</p>
+  </div>
+
+  <!-- Galería -->
+  <section>
+    <h2>Nuestros Shih Tzu</h2>
+    <div class="separador"></div>
+
+    <div class="galeria-grid" id="galeria">
+
+      <div class="galeria-item" onclick="abrirModal('Pelaje largo', '🐶', 'El pelaje largo del Shih Tzu es su característica más llamativa. Requiere cepillado diario o un buen recorte.')">
+        🐶
+        <div class="overlay">Pelaje largo</div>
+      </div>
+
+      <div class="galeria-item" onclick="abrirModal('Shih Tzu bebé', '🐾', 'Los cachorros de Shih Tzu son increíblemente pequeños y tiernos. En sus primeras semanas crecen muy rápido.')">
+        🐾
+        <div class="overlay">Shih Tzu bebé</div>
+      </div>
+
+      <div class="galeria-item" onclick="abrirModal('Hora de jugar', '🎾', 'A los Shih Tzu les encanta jugar aunque no son perros muy activos. Les gustan los juguetes suaves y las pelotas pequeñas.')">
+        🎾
+        <div class="overlay">Jugando</div>
+      </div>
+
+      <div class="galeria-item" onclick="abrirModal('Descansando', '😴', 'El Shih Tzu duerme mucho, hasta 14 horas al día. Les gusta encontrar lugares cómodos y cálidos para descansar.')">
+        😴
+        <div class="overlay">Descansando</div>
+      </div>
+
+      <div class="galeria-item" onclick="abrirModal('Baño y peluquería', '🛁', 'El baño debe ser cada 2-3 semanas. Usar champú especial para perros y secar bien para evitar hongos en el pelaje.')">
+        🛁
+        <div class="overlay">Baño y peluquería</div>
+      </div>
+
+      <div class="galeria-item" onclick="abrirModal('Con su familia', '👨‍👩‍👧', 'Los Shih Tzu son perros muy apegados a su familia humana. Sufren si los dejan solos por mucho tiempo.')">
+        👨‍👩‍👧
+        <div class="overlay">Con su familia</div>
+      </div>
+
+      <div class="galeria-item" onclick="abrirModal('Paseo diario', '🌳', 'Aunque son pequeños, necesitan sus paseos. Dos veces al día por unos 20 minutos es suficiente para mantenerlos felices.')">
+        🌳
+        <div class="overlay">Paseo diario</div>
+      </div>
+
+      <div class="galeria-item" onclick="abrirModal('Hora de comer', '🍽️', 'Deben comer 2 veces al día. Importante no sobrealimentarlos porque tienden a subir de peso con facilidad.')">
+        🍽️
+        <div class="overlay">Hora de comer</div>
+      </div>
+
+      <div class="galeria-item" onclick="abrirModal('Entrenamiento', '🎓', 'Son inteligentes pero algo tercos. Con paciencia y refuerzo positivo aprenden comandos básicos sin problema.')">
+        🎓
+        <div class="overlay">Entrenamiento</div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Modal -->
+  <div class="modal" id="modal">
+    <div class="modal-contenido">
+      <button class="cerrar-modal" onclick="cerrarModal()">✕</button>
+      <div class="emoji-grande" id="modal-emoji"></div>
+      <h3 id="modal-titulo"></h3>
+      <p id="modal-texto"></p>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <p>Hecho con <span>❤️</span> para los amantes del Shih Tzu &nbsp;|&nbsp; 2024</p>
+  </footer>
+
+  <script src="js/nav.js"></script>
+  <script src="js/galeria.js"></script>
+
+</body>
+</html>

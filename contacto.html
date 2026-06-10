@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contacto - Shih Tzu</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav>
+    <div class="logo">Shih<span>Tzu</span> 🐾</div>
+    <div class="hamburger" id="hamburger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+    <ul id="menu">
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="galeria.html">Galería</a></li>
+      <li><a href="cuidados.html">Cuidados</a></li>
+      <li><a href="contacto.html" class="activo">Contacto</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero -->
+  <div class="hero" style="padding: 50px 30px;">
+    <h1>Contacto ✉️</h1>
+    <p>¿Tenés dudas sobre los Shih Tzu? Mandanos un mensaje y te respondemos.</p>
+  </div>
+
+  <!-- Formulario -->
+  <section>
+    <h2>Envianos un mensaje</h2>
+    <div class="separador"></div>
+
+    <div class="form-contacto">
+      <div class="form-grupo" id="grupo-nombre">
+        <label for="nombre">Nombre completo</label>
+        <input type="text" id="nombre" placeholder="Tu nombre" />
+        <span class="error-msg">Por favor escribí tu nombre.</span>
+      </div>
+
+      <div class="form-grupo" id="grupo-email">
+        <label for="email">Correo electrónico</label>
+        <input type="email" id="email" placeholder="tucorreo@ejemplo.com" />
+        <span class="error-msg">Escribí un correo válido.</span>
+      </div>
+
+      <div class="form-grupo" id="grupo-tema">
+        <label for="tema">¿Sobre qué querés preguntar?</label>
+        <select id="tema">
+          <option value="">Seleccioná un tema</option>
+          <option value="cuidados">Cuidados generales</option>
+          <option value="alimentacion">Alimentación</option>
+          <option value="peluqueria">Peluquería</option>
+          <option value="salud">Salud y vacunas</option>
+          <option value="otro">Otro</option>
+        </select>
+        <span class="error-msg">Seleccioná un tema.</span>
+      </div>
+
+      <div class="form-grupo" id="grupo-mensaje">
+        <label for="mensaje">Tu mensaje</label>
+        <textarea id="mensaje" placeholder="Escribí tu pregunta acá..."></textarea>
+        <span class="error-msg">El mensaje no puede estar vacío.</span>
+      </div>
+
+      <button class="btn-enviar" id="btn-enviar">Enviar mensaje 🐾</button>
+
+      <div class="mensaje-ok" id="mensaje-ok">
+        ✅ ¡Gracias por escribirnos! Te respondemos pronto.
+      </div>
+    </div>
+
+    <p style="text-align:center; margin-top:20px; font-size:0.8rem; color:#999;">
+      * Este formulario fue construido con POO usando TypeScript (compilado a JS).
+    </p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>Hecho con <span>❤️</span> para los amantes del Shih Tzu &nbsp;|&nbsp; 2024</p>
+  </footer>
+
+  <script src="js/nav.js"></script>
+  <!-- POO con TypeScript compilado -->
+  <script src="js/contacto.js"></script>
+
+</body>
+</html>
